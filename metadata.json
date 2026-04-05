@@ -1,0 +1,7 @@
+{
+  "name": "Vijetha Dental - Premium Dental Clinic",
+  "description": "Modern family and cosmetic dentistry in Hyderabad. Gentle care, modern technology, and confident smiles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
